@@ -6,6 +6,8 @@ import {
     FaGithub,
     FaInstagram,
     FaFacebookF,
+    FaLinkedinIn,
+    FaXTwitter,
 } from "react-icons/fa6";
 
 const QUICK_LINKS = [
@@ -22,6 +24,16 @@ const SOCIALS = [
         icon: FaGithub,
     },
     {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/jonathanavibd/",
+        icon: FaLinkedinIn,
+    },
+    {
+        label: "X (Twitter)",
+        href: "https://x.com/jonathanavibis",
+        icon: FaXTwitter,
+    },
+    {
         label: "Instagram",
         href: "https://www.instagram.com/jonathan.ab3011?igsi=eWtubm0wMXJmdHY0",
         icon: FaInstagram,
@@ -33,7 +45,7 @@ const SOCIALS = [
     },
     {
         label: "Email",
-        href: "mailto:jonathan.avi30@hotmail.com",
+        href: "mailto:jonathanavibis@outlook.com",
         icon: Mail,
     },
 ];

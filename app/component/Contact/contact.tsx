@@ -60,7 +60,7 @@ export default function ContactSection() {
           <div className="mb-4 flex items-center gap-3">
             <Mail className="h-5 w-5 shrink-0 text-[#00ffaa]" />
             <p className="text-sm text-[#cccccc] sm:text-[0.95rem]">
-              jonathan.avibd24@gmail.com
+              jonathanavibis@outlook.com
             </p>
           </div>
           <div className="mb-4 flex items-center gap-3">

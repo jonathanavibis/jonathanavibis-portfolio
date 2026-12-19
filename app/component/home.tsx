@@ -3,9 +3,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Sparkles, Terminal } from "lucide-react";
-import { FaGithub, FaEnvelope, FaXTwitter } from "react-icons/fa6";
+import { FaGithub, FaEnvelope, FaLinkedinIn } from "react-icons/fa6";
 
-export default function Home() {
+export default function Home({ projectCount = 10 }: { projectCount?: number }) {
   return (
     <section
       id="home"
@@ -72,7 +72,7 @@ export default function Home() {
             {/* Quick Metrics Strip */}
             <div className="my-8 grid grid-cols-3 gap-3.5 max-w-[500px] mx-auto md:mx-0">
               <div className="rounded-2xl border border-white/10 bg-[#141414]/50 p-3.5 text-center md:text-left backdrop-blur-md shadow-sm">
-                <p className="text-2xl font-black text-[#00ffaa] sm:text-3xl">8+</p>
+                <p className="text-2xl font-black text-[#00ffaa] sm:text-3xl">{projectCount}+</p>
                 <p className="text-[11px] text-[#aaaaaa] uppercase tracking-wider font-semibold mt-0.5">Projects Done</p>
               </div>
               <div className="rounded-2xl border border-white/10 bg-[#141414]/50 p-3.5 text-center md:text-left backdrop-blur-md shadow-sm">
@@ -114,16 +114,16 @@ export default function Home() {
                   <FaGithub className="w-4 h-4" />
                 </a>
                 <a
-                  href="https://x.com/jonathanavibis"
+                  href="https://www.linkedin.com/in/jonathanavibd/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="X (Twitter) Profile"
+                  aria-label="LinkedIn Profile"
                   className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-[#141414]/50 text-[#cccccc] backdrop-blur-md transition-all hover:border-[#00ffaa] hover:text-[#00ffaa] hover:scale-105"
                 >
-                  <FaXTwitter className="w-4 h-4" />
+                  <FaLinkedinIn className="w-4 h-4" />
                 </a>
                 <a
-                  href="mailto:jonathan.avibd24@gmail.com"
+                  href="mailto:jonathanavibis@outlook.com"
                   aria-label="Email Me"
                   className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-[#141414]/50 text-[#cccccc] backdrop-blur-md transition-all hover:border-[#00ffaa] hover:text-[#00ffaa] hover:scale-105"
                 >

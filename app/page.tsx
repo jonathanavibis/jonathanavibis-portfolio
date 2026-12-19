@@ -4,14 +4,19 @@ import AboutSection from "@/app/component/about/about";
 import ProjectsSection from "@/app/component/projects/projects";
 import ContactSection from "@/app/component/Contact/contact";
 import Footer from "@/app/component/footer";
+import { getProjectsFromDB } from "@/lib/getProjects";
 
-export default function Page() {
+export const dynamic = "force-dynamic";
+
+export default async function Page() {
+  const projects = await getProjectsFromDB();
+
   return (
     <main>
       <Navbar />
-      <Home />
+      <Home projectCount={projects.length} />
       <AboutSection />
-      <ProjectsSection />
+      <ProjectsSection initialProjects={projects} />
       <ContactSection />
       <Footer />
     </main>
