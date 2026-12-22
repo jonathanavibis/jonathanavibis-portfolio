@@ -39,7 +39,7 @@ export default function Home({ projectCount = 10 }: { projectCount?: number }) {
             <div className="mb-6 flex flex-wrap items-center justify-center gap-2.5 text-xl sm:text-2xl font-bold md:justify-start">
               <span className="text-[#e0e0e0]">Full-Stack</span>
               <span className="text-[#00ffaa] drop-shadow-[0_0_12px_rgba(0,255,170,0.35)]">
-                Web Developer
+                Developer
               </span>
               <span className="text-xs text-[#aaaaaa] font-mono border border-white/15 px-2.5 py-1 rounded-full bg-white/5 backdrop-blur-sm">
                 Next.js &amp; MERN
